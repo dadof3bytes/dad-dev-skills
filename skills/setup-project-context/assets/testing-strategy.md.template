@@ -1,0 +1,59 @@
+# Testing Strategy
+
+## Purpose
+
+This document defines how this project should be tested by humans and Cursor agents.
+
+The goal is a reliable safety net so agents can:
+
+- prove their work
+- catch obvious regressions
+- test authenticated flows when applicable
+- avoid breaking core behaviour
+- provide useful QA evidence in pull requests
+
+## Stack (testing-related)
+
+{{TESTING_STACK_BULLETS}}
+
+## Principles
+
+1. **Test behaviour, not implementation** — prefer user-visible or system-visible outcomes.
+2. **Every bug fix should add a regression test** when the bug is reproducible.
+3. **Every feature issue must have a test plan** — see `docs/issue-writing-guide.md`.
+4. **Do not use production data** — use local/CI test databases and seeded test users.
+5. **Do not bypass auth in E2E** unless using documented test-user or storage-state patterns.
+
+## Test layers
+
+| Layer | Tool | When to use |
+|-------|------|-------------|
+| Unit | {{UNIT_TEST_TOOL}} | Pure logic, helpers, validators |
+| Integration | {{INTEGRATION_TEST_TOOL}} | Server functions, API routes, DB writes |
+| E2E / browser | {{E2E_TEST_TOOL}} | Critical user workflows, auth flows |
+
+## Standard validation commands
+
+Run applicable commands before completing work:
+
+```bash
+{{VALIDATION_COMMANDS}}
+```
+
+## Bug fix verification matrix
+
+| Bug type | Required verification |
+|----------|----------------------|
+| UI-only | lint, typecheck, build; E2E smoke if user-facing |
+| Form | validation unit test; integration write; E2E happy path + error |
+| API / server | integration: happy path, invalid input, permissions if protected |
+| Auth / permissions | integration allowed + blocked; E2E logged-out and role access |
+| DB / schema | schema validate; migration notes if schema changes; integration test |
+
+## E2E / browser QA
+
+{{E2E_NOTES}}
+
+## Open questions
+
+{{OPEN_QUESTIONS}}

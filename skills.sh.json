@@ -1,0 +1,46 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Setup",
+      "description": "First-run project scaffolding and context kit generation.",
+      "skills": [
+        "setup-project-context"
+      ]
+    },
+    {
+      "title": "Plan",
+      "description": "Turn ideas into scoped PRDs and stress-test plans before building.",
+      "skills": [
+        "create-prd",
+        "grill-me"
+      ]
+    },
+    {
+      "title": "Issues",
+      "description": "Break PRDs into agent-ready GitHub issues or file bug tickets.",
+      "skills": [
+        "split-prd-into-issues",
+        "create-bug-issue"
+      ]
+    },
+    {
+      "title": "Orchestrate",
+      "description": "Coordinate multi-issue feature and bug work with dependency-ordered waves.",
+      "skills": [
+        "kickoff-feature-orchestration",
+        "orchestrate-feature-issues",
+        "orchestrate-bug-issues"
+      ]
+    },
+    {
+      "title": "Implement",
+      "description": "Implement scoped issues and resolve merge conflicts on integration branches.",
+      "skills": [
+        "implement-github-issues",
+        "fix-merge-conflicts"
+      ]
+    }
+  ]
+}

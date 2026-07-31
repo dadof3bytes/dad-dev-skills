@@ -1,0 +1,105 @@
+# Issue Writing Guide
+
+## Purpose
+
+This guide explains how to write GitHub issues suitable for Cursor agents to implement.
+
+Good issues are:
+
+- small enough for one agent session
+- clear enough to implement without repeated clarification
+- testable through automated or browser-based QA
+- safe to review and merge
+- scoped to one meaningful change
+
+## Golden rule
+
+> What is the smallest useful change that can be implemented, tested, reviewed, and merged independently?
+
+If an issue cannot land in one focused pull request, split it.
+
+## Issue types
+
+- **Feature** — new functionality
+- **Bug** — broken behaviour (title should start with `Fix`)
+- **Refactor** — internal improvement without behaviour change
+- **Test** — add or improve tests
+- **Documentation** — docs, rules, or agent instructions
+
+## Required sections
+
+Every agent-ready issue must include:
+
+1. **Context** — why this matters
+2. **Goal** — one or two sentences on the outcome
+3. **Scope** — what is included
+4. **Out of Scope** — what must not change
+5. **Acceptance Criteria** — Given/When/Then checkboxes
+6. **Test Plan** — commands and manual steps
+7. **Technical Notes** — likely files, patterns (not prescriptive implementation)
+8. **Dependencies** — Blocked by / Blocks (use `- None` when empty)
+9. **Risk Level** — Low / Medium / High
+10. **Labels** — status, risk, area, agent
+
+## Dependencies format
+
+Use this exact format:
+
+```md
+## Dependencies
+
+Blocked by:
+
+- None
+
+Blocks:
+
+- None
+```
+
+Wire native GitHub dependencies with GraphQL `addBlockedBy` when creating issues from a PRD split.
+
+## Labels
+
+Recommended taxonomy:
+
+```text
+status:needs-review          # default
+status:ready-for-agent       # explicitly queued
+risk:low | risk:medium | risk:high
+area:auth | area:db | area:ui | area:api | area:testing | area:integration | area:docs
+agent:cursor
+queue:priority-high | queue:priority-normal | queue:priority-low
+```
+
+Do not apply `agent:start` when creating issues.
+
+## Risk level guide
+
+**Low** — copy, empty states, minor layout; no auth/schema/billing/secrets.
+
+**Medium** — form/workflow bugs, server functions, contained behaviour fixes with regression tests.
+
+**High** — auth, permissions, tenancy, migrations, billing, external writes, secrets, data deletion. Prefer human review.
+
+## Definition of ready
+
+Use `status:ready-for-agent` only when:
+
+- Context and scope are clear
+- Acceptance criteria are testable
+- Test plan exists
+- Risk level and labels are set
+- No major open questions remain
+
+Otherwise keep `status:needs-review`.
+
+## Bug issues
+
+Bug titles must start with `Fix`. Include reproduction steps, observed vs expected behaviour, and a regression test requirement when reproducible.
+
+See the `create-bug-issue` skill for the full bug template.
+
+## Feature issues from PRDs
+
+See the `split-prd-into-issues` skill for PRD splitting rules and the shared issue template in `references/issue-contract.md` (in the skill pack).

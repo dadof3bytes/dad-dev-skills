@@ -1,0 +1,40 @@
+# Product Context
+
+This document is the product source of truth for AI agents and contributors. Read it before starting product or engineering work.
+
+## What {{PROJECT_NAME}} Does
+
+{{PRODUCT_SUMMARY}}
+
+## Target Users
+
+{{TARGET_USERS}}
+
+## User Roles
+
+{{USER_ROLES}}
+
+## Core Workflows
+
+{{CORE_WORKFLOWS}}
+
+## Goals
+
+{{GOALS}}
+
+## Non-Goals
+
+{{NON_GOALS}}
+
+## Integrations
+
+{{INTEGRATIONS}}
+
+## Open Questions
+
+{{OPEN_QUESTIONS}}
+
+## Repository
+
+- GitHub: {{GITHUB_REPO}}
+- Package manager: {{PACKAGE_MANAGER}}

@@ -1,0 +1,33 @@
+# Auth and Permissions
+
+## Status
+
+{{AUTH_STATUS}}
+
+## Auth provider
+
+{{AUTH_PROVIDER}}
+
+## Session model
+
+{{SESSION_MODEL}}
+
+## Roles and permissions
+
+{{ROLES_AND_PERMISSIONS}}
+
+## Protected routes / resources
+
+{{PROTECTED_RESOURCES}}
+
+## Tenancy / multi-tenant rules
+
+{{TENANCY}}
+
+## Testing auth in development
+
+{{AUTH_TESTING_NOTES}}
+
+## Open questions
+
+{{OPEN_QUESTIONS}}

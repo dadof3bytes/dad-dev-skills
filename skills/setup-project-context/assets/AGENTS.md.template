@@ -1,0 +1,42 @@
+# AGENTS.md
+
+You are working on {{PROJECT_NAME}}.
+
+## Primary rules
+
+- Implement exactly the issue assigned.
+- Do not broaden scope.
+- Do not refactor unrelated code.
+- Do not change auth, permissions, database schema, or environment variables unless the issue explicitly asks for it.
+- Update tests when behaviour changes.
+- Run validation commands before completing work.
+- Open a PR when implementation is complete.
+- Document any skipped checks and why.
+
+## Required reading before coding
+
+Read these files before implementation:
+
+- docs/project-context.md
+- docs/architecture.md
+- docs/auth-and-permissions.md
+- docs/database.md
+- docs/testing-strategy.md
+- docs/issue-writing-guide.md
+
+## Tech stack
+
+{{TECH_STACK_BULLETS}}
+
+## Validation commands
+
+Run the commands that exist in the project:
+
+```bash
+{{VALIDATION_COMMANDS}}
+```
+
+## Repository
+
+- GitHub: {{GITHUB_REPO}}
+- Default branch: {{DEFAULT_BRANCH}}

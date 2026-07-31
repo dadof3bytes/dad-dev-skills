@@ -1,0 +1,35 @@
+# Database
+
+## Status
+
+{{DATABASE_STATUS}}
+
+## Data store
+
+{{DATA_STORE}}
+
+## Schema location
+
+{{SCHEMA_LOCATION}}
+
+## Migration workflow
+
+{{MIGRATION_WORKFLOW}}
+
+## Seed / test data
+
+{{SEED_DATA}}
+
+## Important models / tables
+
+{{IMPORTANT_MODELS}}
+
+## Validation commands
+
+```bash
+{{DATABASE_VALIDATION_COMMANDS}}
+```
+
+## Open questions
+
+{{OPEN_QUESTIONS}}

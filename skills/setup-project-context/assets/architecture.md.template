@@ -1,0 +1,35 @@
+# Architecture
+
+## Overview
+
+{{ARCHITECTURE_OVERVIEW}}
+
+## Tech stack
+
+{{TECH_STACK_BULLETS}}
+
+## Directory structure
+
+{{DIRECTORY_STRUCTURE}}
+
+## Key modules
+
+{{KEY_MODULES}}
+
+## Runtime topology
+
+{{RUNTIME_TOPOLOGY}}
+
+## Important paths
+
+| Path | Purpose |
+|------|---------|
+{{IMPORTANT_PATHS_TABLE}}
+
+## External services
+
+{{EXTERNAL_SERVICES}}
+
+## Open questions
+
+{{OPEN_QUESTIONS}}
